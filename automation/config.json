@@ -1,0 +1,5 @@
+{
+    "raw_file_name": "Sample - Superstore.csv",
+    "sql_staging_refresh": "sql/staging/02_refresh_staging.sql",
+    "sql_kpi_refresh": "sql/kpi/03_refresh_kpi.sql"
+}

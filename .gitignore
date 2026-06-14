@@ -1,0 +1,17 @@
+# Data files
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Ignore Power BI file (often too large and binary)
+dashboard/sandbox/*
+
+# Logs
+automation/logs/*.log
+!automation/logs/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+.env
